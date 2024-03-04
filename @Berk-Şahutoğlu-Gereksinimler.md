@@ -16,4 +16,4 @@ Akış: Gönderileri tarihe göre sıralamalı
 
 Önemli Konu Bölümü: Kullanıcıların mutlaka görmesi gereken birkaç önemli haberi göstermeli.
 
-Bildirimler: Kullanıcıya gelen bildirimleri göstermeli.
+Bildirim Görüntüleme: Kullanıcıya gelen bildirimleri göstermeli.
