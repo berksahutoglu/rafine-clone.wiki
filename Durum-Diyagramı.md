@@ -1,1 +1,1 @@
-s
+![Durum Diyagramı](https://github.com/berksahutoglu/rafine-clone/blob/main/Rafine-Clone%20Kullan%C4%B1c%C4%B1%20Kullan%C4%B1m%20Senaryosu%20Diyagram%C4%B1.png)
