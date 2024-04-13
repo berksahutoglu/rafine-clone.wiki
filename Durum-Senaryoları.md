@@ -1,1 +1,1 @@
-[Durum Senaryoları](https://github.com/berksahutoglu/rafine-clone/raw/main/rafine-clone%20proje%20plan%C4%B1.xlsx)
+[Durum Senaryoları](https://github.com/berksahutoglu/rafine-clone/raw/main/Rafine-Clone%20Use%20Case.docx)
