@@ -1,2 +1,1 @@
-
-![aadas](Rafine-Clone%20Veritabanı%20Tasarımı.png)
+![Veritabanı Diyagramı](https://github.com/berksahutoglu/rafine-clone/blob/main/Rafine-Clone%20Veritaban%C4%B1%20Tasar%C4%B1m%C4%B1.png)
